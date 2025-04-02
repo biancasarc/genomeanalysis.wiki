@@ -1,8 +1,18 @@
-Welcome to the genomeanalysis wiki!
+# Project Plan – Genome Analysis
+## AIM OF PROJECT
+The aim of the project is to perform a de novo chromosome assembly from a combination of Illumina short reads and Nanopore long reads combined with Hi-C scaffolding technology. This will allow us to identify genes, both general and species-specific, that account for the heat tolerance phenotypes in N. japonicum. 
+
+### The main goals are:
+1.	Genome assembly
+2.	Genome polishing
+3.	Assembly quality assessment - Busco and Quast.
+4.	Structural and functional annotation.
+5.	Differential expression analysis (including different comparisons)
+
+## SOFTWARES AND CHECKPOINTS
 
 
-
-| Category                           | Tool            | Description                                                                 | Time         | Checkpoint |
+| Analysis Type                          | Software          | Description                                                                 | Time         | Checkpoint |
 |------------------------------------|----------------|---------------------------------------------------------------------------|-------------|------------|
 | **Genome assembly**                | Canu           | De novo whole-genome shotgun assembler. For long-read sequences.         | 17h         | 07-Apr     |
 |                                    | Flye           | De novo assembler for long reads - Nanopore                               | 5h          | 08-Apr     |
