@@ -6,8 +6,9 @@ The aim of the project is to perform a de novo chromosome assembly from a combin
 1.	Genome assembly
 2.	Genome polishing
 3.	Assembly quality assessment - Busco and Quast.
-4.	Structural and functional annotation.
-5.	Differential expression analysis (including different comparisons)
+4.	Transcriptome assembly
+5.	Structural and functional annotation.
+6.	Differential expression analysis (including different comparisons)
 
 ## SOFTWARES AND CHECKPOINTS
 
