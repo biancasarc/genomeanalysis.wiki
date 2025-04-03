@@ -5,11 +5,13 @@ The aim of the project is to perform a de novo chromosome assembly from a combin
 ### The main goals are:
 1.	Reads pre-processing
 2.	Genome assembly
-3.	Genome polishing
-4.	Assembly quality assessment - Busco and Quast.
-5.	Transcriptome assembly
-6.	Structural and functional annotation.
-7.	Differential expression analysis (including different comparisons)
+3.	Assembly quality assessment
+4.	Genome polishing
+5.	RNA Mapping
+6.	Hi-C Scaffolding
+7.	Structural and functional annotation
+8.	Differential expression analysis
+9.	Chloroplast assembly and annotation
 
 ## SOFTWARES AND CHECKPOINTS
 | Analysis                          | Software        | Description                                                                                                                                 | Time        | Checkpoint |
