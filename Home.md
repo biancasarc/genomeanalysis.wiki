@@ -3,17 +3,18 @@
 The aim of the project is to perform a de novo chromosome assembly from a combination of Illumina short reads and Nanopore long reads combined with Hi-C scaffolding technology. This will allow us to identify genes, both general and species-specific, that account for the heat tolerance phenotypes in N. japonicum. 
 
 ### The main goals are:
-1.	Genome assembly
-2.	Genome polishing
-3.	Assembly quality assessment - Busco and Quast.
-4.	Transcriptome assembly
-5.	Structural and functional annotation.
-6.	Differential expression analysis (including different comparisons)
+1.	Reads pre-processing
+2.	Genome assembly
+3.	Genome polishing
+4.	Assembly quality assessment - Busco and Quast.
+5.	Transcriptome assembly
+6.	Structural and functional annotation.
+7.	Differential expression analysis (including different comparisons)
 
 ## SOFTWARES AND CHECKPOINTS
 | Analysis                          | Software        | Description                                                                                                                                 | Time        | Checkpoint |
 |-----------------------------------|-----------------|---------------------------------------------------------------------------------------------------------------------------------------------|-------------|------------|
-| **Quality control**               | FastQC          | Checks quality of short reads.                                                                                                              | 10min       | 07-Apr     |
+| **Reads pre-processing**               | FastQC          | Checks quality of short reads.                                                                                                              | 10min       | 07-Apr     |
 |                                   | Trimmomatic     | Trims Illumina (FASTQ) to remove adapters.                                                                                                  | 20min       | 07-Apr     |
 | **Genome assembly**               | Flye            | De novo assembler for long reads - Nanopore                                                                                                 | 5h          | 07-Apr     |
 | **Assembly quality assessment**   | BUSCO           | Can evaluate the quality of both genome and transcriptome, by analysing the conserved genes.                                                |             | 08-Apr     |
