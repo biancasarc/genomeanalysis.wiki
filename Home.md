@@ -8,10 +8,10 @@ The aim of the project is to perform a de novo chromosome assembly from a combin
 3.	Assembly quality assessment
 4.	Genome polishing
 5.	RNA Mapping
-6.	Hi-C Scaffolding
+6.	Hi-C Scaffolding *(extra analysis)*
 7.	Structural and functional annotation
 8.	Differential expression analysis
-9.	Chloroplast assembly and annotation
+9.	Chloroplast assembly and annotation *(extra analysis)*
 
 ## SOFTWARES AND CHECKPOINTS
 | Analysis                          | Software        | Description                                                                                                                                 | Time        | Checkpoint |
@@ -50,3 +50,5 @@ The aim of the project is to perform a de novo chromosome assembly from a combin
         * annotation
         * expression
     * data
+
+*Find metadata file in the main branch.*
