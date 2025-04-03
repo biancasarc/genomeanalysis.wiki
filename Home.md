@@ -28,3 +28,20 @@ The aim of the project is to perform a de novo chromosome assembly from a combin
 |                                    | STAR           | Fast RNA-seq mapper. Detects splice-junctions between exons.            | 15min       | 09-May     |
 |                                    | featureCounts  | Tool to quantify gene expression levels. Uses the annotation file to assign reads to genomic features. | 12h         | 09-May     |
 |                                    | Orthofinder   | This is used to identify shared and unique genes across moss species.   | 15min-1h    | 14-May     |
+
+### Data organization:
+
+* genomeanalysis
+    * analyses
+        * dna_assembly
+        * dna_polishing
+        * rna_assembly
+        * annotation
+        * expression
+    * code
+        * dna_assembly
+        * dna_polishing
+        * rna_assembly
+        * annotation
+        * expression
+    * data
