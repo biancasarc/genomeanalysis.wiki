@@ -14,25 +14,25 @@ The aim of the project is to perform a de novo chromosome assembly from a combin
 9.	Chloroplast assembly and annotation *(extra analysis)*
 
 ## SOFTWARES AND CHECKPOINTS
-| Analysis                          | Software        | Description                                                                                                                                 | Time        | Checkpoint | Done or Nah  |
-|-----------------------------------|-----------------|---------------------------------------------------------------------------------------------------------------------------------------------|-------------|------------|
-| **Reads pre-processing**               | FastQC          | Checks quality of short reads.                                                                                                              | 10min       | 07-Apr     | ✅ |
-|                                   | Trimmomatic     | Trims Illumina (FASTQ) to remove adapters.                                                                                                  | 20min       | 07-Apr     |   |
-| **Genome assembly**               | Flye            | De novo assembler for long reads - Nanopore                                                                                                 | 5h          | 07-Apr     |   |
-| **Assembly quality assessment**   | BUSCO           | Can evaluate the quality of both genome and transcriptome, by analysing the conserved genes.                                                |             | 08-Apr     |   |
-|                                   | QUAST           | Evaluates the quality of a new genome.                                                                                                      | <15 min     |            |   |
-| **Genome polishing**              | Pilon           | Identifies inconsistencies in the input genome by comparing short reads against long reads.                                                 | 12h         | 10-Apr     |   |
-|                                   | RepeatMasking   | Detects and maps repeat sequences, which could interfere with the analysis.                                                                 | 1h 40mins   | 11-Apr     |   |
-| **RNA Mapping**                   | hisat2          | Mapping tool. Maps RNA reads to reference.                                                                                                  | 20min       | 25-Apr     |   |
-|                                   | STAR            | Fast RNA-seq mapper. Detects splice-junctions between exons.                                                                               | 15min       | 25-Apr     |   |
-| **Hi-C Scaffolding**              | Yahs            | Scaffolds genome using Hi-C data. Works with Nanopore.                                                                                      | 1h          | 25-Apr     |   |
-| **Structural and functional annotation** | BRAKER2      | Structural annotation pipeline. Uses genomic and RNA data to generate gene structure annotations                                           | 3h 20mins   | 25-Apr     |   |
-|                                   | eggNOGmapper    | Functional annotation. Compares with already known ontology entries.                                                                        | 2h          | 28-Apr     |   |
-| **Differential expression analysis** | featureCounts | Tool to quantify gene expression levels. Uses the annotation file to assign reads to genomic features.                                      | 12h         | 09-May     |   |
-|                                   | Orthofinder     | This is used to identify shared and unique genes across moss species.                                                                       | 15min-1h    | 09-May     |   |
-| **Assembly of chloroplast genome** | GetOrganelle   | Tool specialised in organelle genome assembly.                                                                                              | 2h          | 14-May     |   |
-| **Annotation of chloroplast genome** | eggNOGmapper | Functional annotation. Compares with already known ontology entries.                                                                        | 2h          | 14-May     |   |
-| **PROJECT** | **PRESENTATION** | **!!!**                                                                        |          | 28-May     |   |
+| Analysis                          | Software       | Description                                                                                                                                  | Time        | Checkpoint | Status |
+|----------------------------------|----------------|----------------------------------------------------------------------------------------------------------------------------------------------|-------------|------------|--------|
+| Reads pre-processing             | FastQC         | Checks quality of short reads.                                                                                                               | 10min       | 07-Apr     | [x]    |
+|                                  | Trimmomatic    | Trims Illumina (FASTQ) to remove adapters.                                                                                                   | 20min       | 07-Apr     | [ ]    |
+| Genome assembly                  | Flye           | De novo assembler for long reads - Nanopore                                                                                                  | 5h          | 07-Apr     | [ ]    |
+| Assembly quality assessment      | BUSCO          | Can evaluate the quality of both genome and transcriptome, by analysing the conserved genes.                                                 |             | 08-Apr     | [ ]    |
+|                                  | QUAST          | Evaluates the quality of a new genome.                                                                                                       | <15 min     |            | [ ]    |
+| Genome polishing                 | Pilon          | Identifies inconsistencies in the input genome by comparing short reads against long reads.                                                  | 12h         | 10-Apr     | [ ]    |
+| RepeatMasking                    | RepeatMasker   | Detects and maps repeat sequences, which could interfere with the analysis.                                                                  | 1h 40mins   | 11-Apr     | [ ]    |
+| RNA Mapping                      | hisat2         | Mapping tool. Maps RNA reads to reference.                                                                                                   | 20min       | 25-Apr     | [ ]    |
+|                                  | STAR           | Fast RNA-seq mapper. Detects splice-junctions between exons.                                                                                 | 15min       | 25-Apr     | [ ]    |
+| Hi-C Scaffolding                 | Yahs           | Scaffolds genome using Hi-C data. Works with Nanopore.                                                                                       | 1h          | 25-Apr     | [ ]    |
+| Structural and functional annotation | BRAKER2     | Structural annotation pipeline. Uses genomic and RNA data to generate gene structure annotations                                            | 3h 20mins   | 25-Apr     | [ ]    |
+|                                  | eggNOGmapper   | Functional annotation. Compares with already known ontology entries.                                                                         | 2h          | 28-Apr     | [ ]    |
+| Differential expression analysis | featureCounts  | Tool to quantify gene expression levels. Uses the annotation file to assign reads to genomic features.                                      | 12h         | 09-May     | [ ]    |
+|                                  | Orthofinder    | This is used to identify shared and unique genes across moss species.                                                                       | 15min–1h    | 09-May     | [ ]    |
+| Assembly of chloroplast genome   | GetOrganelle   | Tool specialised in organelle genome assembly.                                                                                               | 2h          | 14-May     | [ ]    |
+| Annotation of chloroplast genome| eggNOGmapper   | Functional annotation. Compares with already known ontology entries.                                                                         | 2h          | 14-May     | [ ]    |
+| PROJECT                          | PRESENTATION   | !!!                                                                                                                                          |             | 28-May     | [ ]    |
 
 ### Data organization:
 
