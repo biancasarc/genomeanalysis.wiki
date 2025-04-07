@@ -51,6 +51,7 @@ The aim of the project is to perform a de novo chromosome assembly from a combin
         * expression
     * data
         * raw_data
+             #this file has soft links to the raw data in paper 4
 
 
 *Find metadata file in the main branch.*
