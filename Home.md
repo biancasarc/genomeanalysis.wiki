@@ -40,21 +40,21 @@ The aim of the project is to perform a de novo chromosome assembly from a combin
     * analyses (to be renamed results)
         * preprocessing
         * dna_assembly
-        * dna_polishing
-        * rna_assembly
-        * annotation
-        * expression
+        * dna_polishing*
+        * rna_assembly*
+        * annotation*
+        * expression*
     * code
         * preprocessing
-        * dna_assembly
-        * dna_polishing
-        * rna_assembly
-        * annotation
-        * expression
+        * dna_assembly*
+        * dna_polishing*
+        * rna_assembly*
+        * annotation*
+        * expression*
     * data
         * raw_data
              #this file has soft links to the raw data in paper 4
         * preprocessing
 
-
+ *=file doesn't exist yet
 *Find metadata file in the main branch.*
