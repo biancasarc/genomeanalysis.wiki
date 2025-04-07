@@ -37,13 +37,15 @@ The aim of the project is to perform a de novo chromosome assembly from a combin
 ### Data organization:
 
 * genomeanalysis
-    * analyses
+    * analyses (to be renamed results)
+        * preprocessing
         * dna_assembly
         * dna_polishing
         * rna_assembly
         * annotation
         * expression
     * code
+        * preprocessing
         * dna_assembly
         * dna_polishing
         * rna_assembly
@@ -52,6 +54,7 @@ The aim of the project is to perform a de novo chromosome assembly from a combin
     * data
         * raw_data
              #this file has soft links to the raw data in paper 4
+        * preprocessing
 
 
 *Find metadata file in the main branch.*
