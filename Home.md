@@ -50,5 +50,7 @@ The aim of the project is to perform a de novo chromosome assembly from a combin
         * annotation
         * expression
     * data
+        * raw_data
+
 
 *Find metadata file in the main branch.*
