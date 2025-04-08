@@ -43,6 +43,8 @@ The aim of the project is to perform a de novo chromosome assembly from a combin
              * fastqc
              * trimmomatic
         * dna_assembly
+        * dna_assembly_quality
+             * busco
         * dna_polishing*
         * rna_assembly*
         * annotation*
