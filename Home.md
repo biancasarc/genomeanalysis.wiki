@@ -39,6 +39,18 @@ The aim of the project is to perform a de novo chromosome assembly from a combin
 ### Data organization:
 
 * genomeanalysis
+
+    * code
+        * preprocessing
+        * dna_assembly
+        * dna_mapping
+        * polishing
+
+    * data
+        * raw_data
+             #this file has soft links to the raw data in paper 4
+        * illumina_bam ???
+
     * results
         * preprocessing
              * fastqc
@@ -46,23 +58,20 @@ The aim of the project is to perform a de novo chromosome assembly from a combin
         * dna_assembly
         * dna_assembly_quality
              * busco
+             * quast
+        * dna_mapping
         * polishing
-        * rna_assembly*
-        * annotation*
-        * expression*
-    * code
-        * preprocessing
-        * dna_assembly
-        * polishing
-        * rna_assembly*
-        * annotation*
-        * expression*
-    * data
-        * raw_data
-             #this file has soft links to the raw data in paper 4
-        * preprocessing
+             * polishing_quality
 
- *=file doesn't exist yet
+There is also a remote directory used for files that are too big. The path is:
+
+**/proj/uppmax2025-3-3/nobackup/work/bianca/**
+
+Here, the following files are found:
+
+*bianca
+
+    * dna_mapping
 
 
 *Find metadata file in the main branch.*
