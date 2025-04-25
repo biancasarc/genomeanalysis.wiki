@@ -65,11 +65,11 @@ The aim of the project is to perform a de novo chromosome assembly from a combin
 
 There is also a remote directory used for files that are too big. The path is:
 
-**/proj/uppmax2025-3-3/nobackup/work/bianca/**
+    * /proj/uppmax2025-3-3/nobackup/work/bianca/**
 
 Here, the following files are found:
 
-*bianca
+* bianca
 
     * dna_mapping
 
