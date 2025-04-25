@@ -13,6 +13,7 @@ The aim of the project is to perform a de novo chromosome assembly from a combin
 8.	Differential expression analysis
 9.	Chloroplast assembly and annotation *(extra analysis)*
 
+
 ## SOFTWARES AND CHECKPOINTS
 | Analysis                          | Software       | Description                                                                                                                                  | Time        | Checkpoint | Done or Nah |
 |----------------------------------|----------------|----------------------------------------------------------------------------------------------------------------------------------------------|-------------|------------|--------------|
@@ -22,8 +23,8 @@ The aim of the project is to perform a de novo chromosome assembly from a combin
 | Assembly quality assessment      | BUSCO          | Can evaluate the quality of both genome and transcriptome, by analysing the conserved genes.                                                 |             | 08-Apr     |              |
 |                                  | QUAST          | Evaluates the quality of a new genome.                                                                                                       | <15 min     |            |✅            |
 | DNA mapping                      | BWA            |                                                                                                    | 1h          | 10-Apr     |✅            |
-| Genome polishing                 | Pilon          | Identifies inconsistencies in the input genome by comparing short reads against long reads.                                                  | 12h         | 10-Apr     |              |
-| RepeatMasking                    | RepeatMasker   | Detects and maps repeat sequences, which could interfere with the analysis.                                                                  | 1h 40mins   | 11-Apr     |              |
+| Genome polishing                 | Pilon          | Identifies inconsistencies in the input genome by comparing short reads against long reads.                                                  | 12h         | 10-Apr     |✅             |
+| Polish quality assessment        | QUAST          | Evaluates the quality of polished genome.                                                                                                       | <15 min     | 11-Apr     |✅            || RepeatMasking                    | RepeatMasker   | Detects and maps repeat sequences, which could interfere with the analysis.                                                                  | 1h 40mins   | 11-Apr     |              |
 | RNA Mapping                      | hisat2         | Mapping tool. Maps RNA reads to reference.                                                                                                   | 20min       | 25-Apr     |              |
 |                                  | STAR           | Fast RNA-seq mapper. Detects splice-junctions between exons.                                                                                 | 15min       | 25-Apr     |              |
 | Hi-C Scaffolding                 | Yahs           | Scaffolds genome using Hi-C data. Works with Nanopore.                                                                                       | 1h          | 25-Apr     |              |
