@@ -70,7 +70,6 @@ There is also a remote directory used for files that are too big. The path is:
 Here, the following files are found:
 
 * bianca
-
     * dna_mapping
 
 
