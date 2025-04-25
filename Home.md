@@ -71,7 +71,7 @@ There is also a remote directory used for files that are too big. The path is:
 
     /proj/uppmax2025-3-3/nobackup/work/bianca/
 
-Here, the following files are found:
+Here, the following directories are found:
 
 * bianca
     * dna_mapping
