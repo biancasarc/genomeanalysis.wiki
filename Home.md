@@ -38,6 +38,8 @@ The aim of the project is to perform a de novo chromosome assembly from a combin
 
 ### Data organization:
 Path:
+
+
     /home/bianc/genomeanalysis
 
 * genomeanalysis
