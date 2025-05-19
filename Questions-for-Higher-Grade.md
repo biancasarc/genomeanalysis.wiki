@@ -169,4 +169,17 @@ The variants of Blast+ are:
 
 *23. How relevant is the output format that you choose?*
 
-The output format is very relevant - in depends entirely on the downstream analysis and interpretation, and on the biological question that we're trying to answer.
+The output format is very relevant - in depends entirely on the downstream analysis and interpretation, and on the biological question that we're trying to answer. It can also depend on whether we're looking to obtain the results in a machine readable format, or human readable format.
+
+### Mapping
+
+*25. What are SAM files and what information can we find in them? How are BAM files different from SAM files and why do we always want to have BAM instead of SAM files?*
+
+SAM files are text formated files that contain alignment information. They are the output of the mapping process and show the location where the reads fit on the reference genome. They contain both alignment data and metadata. They are created in a way to be human readable.
+
+BAM files contain the same information as SAM files, but in the binary version. They are machine optimized for the purpose of being used in downstream analysis, this format being accepted by a wide variety of tools. They are also a compressed version of SAM, taking up to 10 times less disk space, making them much faster and easier to handle. This is the reason why after obtaining a SAM file we're seeking to convert it into BAM. Additionally, BAM files can be indexed and transformed into BAI.
+
+
+*26. What percentage of your reads map back to your contigs? Why do you think that is?*
+
+The overall alignment rate results for HISAT2 ([click here to view](https://github.com/biancasarc/genomeanalysis/blob/main/data/rna_mapping_results/hisat2.9923442.out)) show that approximately 9% of reads were mapped back to the contigs. This percentage might seem low at first, but it makes sense it the context: we mapped a few RNA-seq reads on a sequence that represents a whole chromosome. These sequences only correspont to a small part of the chromosome, which has many more other coding and non-coding genes.
