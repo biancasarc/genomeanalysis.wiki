@@ -1,4 +1,3 @@
-![](github.com/biancasarc/genomeanalysis/blob/main/data/01_dna_assembly_results/quast/basic_stats/GC_content_plot.pdf)
 ## Preprocessing
 The analysis was started by preprocessing the reads:
 
@@ -10,4 +9,4 @@ De novo assembly was performed using __Flye__ on clean Nanopore reads. Flye is a
 
 [👾 check code](https://github.com/biancasarc/genomeanalysis/blob/main/code/dna_assembly/flye_assembly.txt)
 
-!(/github.com/biancasarc/genomeanalysis/blob/main/data/01_dna_assembly_results/quast/basic_stats/GC_content_plot.pdf)
+![](https://github.com/biancasarc/genomeanalysis/blob/main/data/01_dna_assembly_results/quast/basic_stats/GC_content_plot.png)
