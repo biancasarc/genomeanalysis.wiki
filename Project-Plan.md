@@ -41,7 +41,7 @@ The aim of the project is to perform a de novo chromosome assembly from a combin
 
 
 
-## SOFTWARES AND CHECKPOINTS
+## PLAN AND CHECKPOINTS
 | Analysis                          | Software       | Description                                                                                                                                  | Time        | Checkpoint | Done or Nah |
 |----------------------------------|----------------|----------------------------------------------------------------------------------------------------------------------------------------------|-------------|------------|--------------|
 | Reads pre-processing             | FastQC         | Checks quality of short reads.                                                                                                               | 10min       | 07-Apr     | ✅          |
@@ -61,51 +61,6 @@ The aim of the project is to perform a de novo chromosome assembly from a combin
 | Structural and functional annotation | BRAKER2     | Structural annotation pipeline. Uses genomic and RNA data to generate gene structure annotations                                            | 3h 20mins   | 27-Apr     |      ✅         |
 |                                  | eggNOGmapper   | Functional annotation. Compares with already known ontology entries.                                                                         | 2h          | 28-Apr     |   ✅            |
 | Differential expression analysis | featureCounts  | Tool to quantify gene expression levels. Uses the annotation file to assign reads to genomic features.                                      | 12h         | 09-May     |     ✅          |
-|                                  | Orthofinder    | This is used to identify shared and unique genes across moss species.                                                                       | 15min–1h    | 09-May     |              |
-| Assembly of chloroplast genome   | GetOrganelle   | Tool specialised in organelle genome assembly.                                                                                               | 2h          | 14-May     |              |
+| Assembly of chloroplast genome   | GetOrganelle   | Tool specialised in organelle genome assembly.                                                                                               | 2h          | 14-May     | ✅              |
 | Annotation of chloroplast genome| eggNOGmapper   | Functional annotation. Compares with already known ontology entries.                                                                         | 2h          | 14-May     |              |
 | PROJECT                          | PRESENTATION   | !!!                                                                                                                                          |             | 28-May     |              |
-
-
-### Data organization:
-Path:
-
-
-    /home/bianc/genomeanalysis
-
-* genomeanalysis
-
-    * code
-        * preprocessing
-        * dna_assembly
-        * dna_mapping
-        * polishing
-
-    * data
-        * raw_data
-             #this file has soft links to the raw data in paper 4
-        * illumina_bam ???
-
-    * results
-        * preprocessing
-             * fastqc
-             * trimmomatic
-        * dna_assembly
-        * dna_assembly_quality
-             * busco
-             * quast
-        * dna_mapping
-        * polishing
-             * polishing_quality
-
-There is also a remote directory used for files that are too big. The path is:
-
-    /proj/uppmax2025-3-3/nobackup/work/bianca/
-
-Here, the following directories are found:
-
-* bianca
-    * dna_mapping
-
-
-*Find metadata file in the main branch.*
