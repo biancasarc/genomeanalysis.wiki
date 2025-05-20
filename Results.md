@@ -1,4 +1,4 @@
-
+![](github.com/biancasarc/genomeanalysis/blob/main/data/01_dna_assembly_results/quast/basic_stats/GC_content_plot.pdf)
 ## Preprocessing
 The analysis was started by preprocessing the reads:
 
