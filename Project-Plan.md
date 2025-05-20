@@ -7,36 +7,36 @@ The aim of the project is to perform a de novo chromosome assembly from a combin
 > * FastQC
 > * Trimmomatic
 2.	Genome assembly
-* FLYE
+> * FLYE
 3.	Assembly quality assessment
-* BUSCO
-* QUAST
+> * BUSCO
+> * QUAST
 4.	DNA mapping
-* BWA
+> * BWA
 5.	Genome polishing
-* Pilon
+> * Pilon
 6. Polish quality assessment
-* QUAST
+> * QUAST
 7. Polished DNA mapping
-* BWA
+> * BWA
 8. Duplicate marking
-* Samtools
+> * Samtools
 9.	Hi-C Scaffolding *(extra analysis)*
-* YAHS
-* Juicer
+> * YAHS
+> * Juicer
 10. Scaffold quality assessment
-* QUAST
+> * QUAST
 11. Repeat Masking
-* RepeatMasker
+> * RepeatMasker
 12. RNA mapping
-* hisat2
+> * hisat2
 13. Structural annotation
-* BRAKER2
+> * BRAKER2
 14. Functional annotation
-* eggNOGmapper
+> * eggNOGmapper
 15. Differential expression analysis
-* featureCounts
-* DESeq2
+> * featureCounts
+> * DESeq2
 16. Chloroplast assembly and annotation *(extra analysis)*
 
 
