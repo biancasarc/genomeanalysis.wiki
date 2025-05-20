@@ -9,3 +9,5 @@ The analysis was started by preprocessing the reads:
 De novo assembly was performed using __Flye__ on clean Nanopore reads. Flye is a genome assembler that constructs long DNA sequences by overlapping noisy long reads, typically from technologies like Oxford Nanopore or PacBio. It builds a repeat graph from the reads, resolves repeats, and generates a consensus assembly to reconstruct the genome.
 
 [👾 check code](https://github.com/biancasarc/genomeanalysis/blob/main/code/dna_assembly/flye_assembly.txt)
+
+!(/github.com/biancasarc/genomeanalysis/blob/main/data/01_dna_assembly_results/quast/basic_stats/GC_content_plot.pdf)
