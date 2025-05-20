@@ -4,8 +4,8 @@ The aim of the project is to perform a de novo chromosome assembly from a combin
 
 ### The main steps and tools are:
 1.	Reads pre-processing
-* FastQC
-* Trimmomatic
+> →FastQC
+> →Trimmomatic
 2.	Genome assembly
 * FLYE
 3.	Assembly quality assessment
