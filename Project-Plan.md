@@ -1,13 +1,20 @@
 # Project Plan – Genome Analysis
 ## AIM OF PROJECT
-The aim of the project is to perform a de novo chromosome assembly from a combination of Illumina short reads and Nanopore long reads combined with Hi-C scaffolding technology. This will allow us to identify genes, both general and species-specific, that account for the heat tolerance phenotypes in N. japonicum. 
+The aim of the project is to perform a de novo chromosome assembly from a combination of Illumina short reads and Nanopore long reads combined with Hi-C scaffolding technology. Further, we will perform differential expression analysis using 3 control RNA-seq, and 3 heat treated RNA-seq. This will allow us to identify genes, both general and species-specific, that account for the heat tolerance phenotypes in N. japonicum. 
 
-### The main goals are:
+### The main steps and tools are:
 1.	Reads pre-processing
+* FastQC
+* Trimmomatic
 2.	Genome assembly
+* FLYE
 3.	Assembly quality assessment
+* BUSCO
+* QUAST
 4.	Genome polishing
+* BWA
 5.	RNA Mapping
+
 6.	Hi-C Scaffolding *(extra analysis)*
 7.	Structural and functional annotation
 8.	Differential expression analysis
