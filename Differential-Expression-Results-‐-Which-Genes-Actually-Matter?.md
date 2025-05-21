@@ -1,10 +1,11 @@
 # Heat Stress-Related Genes
 
+Below is the list of genes which were found to be the most significant, as well as biological interpretation and hypotheses.
 ### SGR1 - Senescence-Inducible Chloroplast STAYGREEN Protein
 
 - **Gene ID:** SGR1  
 - **EggNOG ID:** 28NEG  
-- **Expression:** Upregulated in heat
+- **Expression:** 🔴 Upregulated
 
 This gene contributes to accelerating chlorophyll degradation during plant senescence (Park et al., 2013). During heat stress, chlorophyll is degraded into free Chl and several other phototoxic intermediates (Sakuraba et al., 2014). STAYGREEN (SGR) genes help degrade these intermediates, acting as a detoxification mechanism to limit damage. Heat-induced leaf senescence is an important part of the plant’s stress response, since leaf health closely correlates with lifespan and resistance (Zhang et al., 2021). Upregulation of SGR genes during chlorophyll degradation has been observed in many plant species such as pea (*Pisum sativum*), tomato (*Solanum lycopersicum*), and tall fescue (*Festuca arundinacea*) (Sakuraba et al., 2014).
 
@@ -14,7 +15,7 @@ This gene contributes to accelerating chlorophyll degradation during plant senes
 
 - **Gene ID:** -  
 - **EggNOG ID:** COG1131  
-- **Expression:** Downregulated
+- **Expression:** 🔵 Downregulated
 
 ABC transporters form a large gene superfamily involved in responses to environmental stress (El-Gebali et al., 2024). Under heat stress, plants face secondary effects such as dehydration. In wheat, ABC transporters have been significantly downregulated during heat, and they are known to transport hydrophobic protective compounds across membranes to mitigate drought stress (Wang et al., 2024).
 
@@ -24,7 +25,7 @@ ABC transporters form a large gene superfamily involved in responses to environm
 
 - **Gene ID:** 4981864  
 - **EggNOG ID:** COG0666  
-- **Expression:** Downregulated
+- **Expression:** 🔵 Downregulated
 
 This gene is involved in cell adhesion and protein targeting, and has been associated with lipid transport and metabolism (Huerta-Cepas et al., 2019). While not directly connected to heat stress, it may be downregulated to conserve ATP for more urgent cellular responses.
 
@@ -34,7 +35,7 @@ This gene is involved in cell adhesion and protein targeting, and has been assoc
 
 - **Gene ID:** EGK70327.1  
 - **EggNOG ID:** COG0464  
-- **Expression:** Upregulated
+- **Expression:** 🔴 Upregulated
 
 CBX proteins, part of the HP1 family, are involved in chromatin organization (UniProt, 2024). Though no direct link with heat stress has been found, epigenetic regulation is common under environmental stress, including heat (Huang et al., 2024). These proteins may stabilize chromatin or regulate the expression of heat-response genes.
 
@@ -44,7 +45,7 @@ CBX proteins, part of the HP1 family, are involved in chromatin organization (Un
 
 - **Gene ID:** WRKY  
 - **EggNOG ID:** ENOG502CNS9  
-- **Expression:** Downregulated
+- **Expression:** 🔵 Downregulated
 
 WRKY transcription factors are key regulators in stress response, including senescence and abiotic stress (Phukan et al., 2016). In *Arabidopsis thaliana*, WRKY48 negatively impacts heat acclimation, and its downregulation could be part of a protective response (Zhang et al., 2021b).
 
@@ -54,7 +55,7 @@ WRKY transcription factors are key regulators in stress response, including sene
 
 - **Gene ID:** -  
 - **EggNOG ID:** 29TJ0  
-- **Expression:** Downregulated
+- **Expression:** 🔵 Downregulated
 
 Remorin proteins, associated with the plasma membrane, play diverse roles in plant responses (Jarsch & Ott, 2011). Upregulation has been linked to cold tolerance in *Deschampsia antarctica*, while downregulation under heat is expected (Wang et al., 2022).
 
@@ -64,7 +65,7 @@ Remorin proteins, associated with the plasma membrane, play diverse roles in pla
 
 - **Gene ID:** 885946  
 - **EggNOG ID:** COG0443  
-- **Expression:** Upregulated
+- **Expression:** 🔴 Upregulated
 
 HSP70 proteins are molecular chaperones that prevent protein aggregation and aid in refolding during stress (Wang et al., 2016). In *Physcomitrella patens*, HSP70 was linked to dehydration recovery, highlighting its role in broader stress resistance.
 
@@ -74,7 +75,7 @@ HSP70 proteins are molecular chaperones that prevent protein aggregation and aid
 
 - **Gene ID:** -  
 - **EggNOG ID:** 28MUW  
-- **Expression:** Upregulated
+- **Expression:** 🔴 Upregulated
 
 Although the FkbM family has not been directly associated with heat stress, other methyltransferases such as SDG25 play roles in maintaining the expression of stress-response genes during and after heat exposure (Liu et al., 2020). This gene might influence gene expression in recovery phases.
 
