@@ -79,7 +79,7 @@ The statistics are very similar to the ones before Pilon. The largest contig has
 
 ## Scaffolding
 
-caffolding is a step in genome assembly where contigs are ordered, oriented, and linked together into longer sequences called scaffolds. This is done using information about how sequences are physically or spatially related, it this case using Hi-C data. This step is done quite early on in order to have a scaffolded, great quality genome to use in downstream analysis.
+Scaffolding is a step in genome assembly where contigs are ordered, oriented, and linked together into longer sequences called scaffolds. This is done using information about how sequences are physically or spatially related, it this case using Hi-C data. This step is done quite early on in order to have a scaffolded, great quality genome to use in downstream analysis.
 
 Scaffolding is done with __YAHS__, which is a tool that uses Hi-C data. It builds chromosome-scale scaffolds by assuming that regions of the genome that are physically close will have high interaction frequencies.
 [👾check out my code😎](https://github.com/biancasarc/genomeanalysis/blob/main/code/scaffolding/yahs.sh)
@@ -114,3 +114,5 @@ Indeed, the largest contig is almost 16 Mbp, while the whole genome is almost 17
 
 The Juicer contact map is a heatmap that shows how frequently different parts of the genome interact with each other. Here, axes X and Y are genomic coordinates, and each pixel represents an interaction frequency between two regions. The bright red indicates high interactions between the regions. In this case, we see a long, bright and almost always continuous red line. This indicates a contiguous and correctly ordered scaffold. There are a few intrerruptions to the red line, that suggest areas with lesser interaction. We can even hypothesize that that one of those points could be the centromere of the chromosome, since they are non-coding regions, so there would be no interaction.
 In the lower right region we can see some black lines, which indicate where the other small condigs begin.
+
+An important observation is that **scaffolding was the most significat step in increasing the quality and contiguity of the alignment**, far surpasing polishing. 
