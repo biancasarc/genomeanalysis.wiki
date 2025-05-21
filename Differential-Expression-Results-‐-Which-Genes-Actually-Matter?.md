@@ -44,7 +44,7 @@ CBX proteins, part of the HP1 family, are involved in chromatin organization (Un
 ### WRKY Transcription Factor
 
 - **Gene ID:** WRKY  
-- **EggNOG ID:** ENOG502CNS9  
+- **EggNOG ID:** 28KH1  
 - **Expression:** 🔵 Downregulated
 
 WRKY transcription factors are key regulators in stress response, including senescence and abiotic stress (Phukan et al., 2016). In *Arabidopsis thaliana*, WRKY48 negatively impacts heat acclimation, and its downregulation could be part of a protective response (Zhang et al., 2021b).
