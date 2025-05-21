@@ -15,6 +15,7 @@ The 10 most significat genes by log2FoldChange, escore and padj are:
 | COG0443    | Belongs to the heat shock protein 70 family                             | -              | 1961.82521       | 39584.65366    | up         | 4.334674855    | 4.334674855  | 1.18E-13   |
 | 28MUW      | Methyltransferase FkbM domain                                           | -              | 2.473093713      | 102.8850227    | up         | 5.370978166    | 5.370978166  | 1.63E-09   |
 
+[link to table here](https://github.com/biancasarc/genomeanalysis/blob/main/data/09_differential_expression/Final_10_annotated_and_statistics.csv)
 ---
 ![](https://github.com/biancasarc/genomeanalysis/blob/main/images/differential_expression/Plot_top_10_genes.png)
 
