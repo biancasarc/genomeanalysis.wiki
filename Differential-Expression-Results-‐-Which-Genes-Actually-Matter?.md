@@ -1,5 +1,7 @@
 # Heat Stress-Related Genes
 
+
+![](https://github.com/biancasarc/genomeanalysis/blob/main/images/differential_expression/Plot_top_10_genes.png)
 Below is the list of genes which were found to be the most significant, as well as biological interpretation and hypotheses.
 ### SGR1 - Senescence-Inducible Chloroplast STAYGREEN Protein
 
