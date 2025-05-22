@@ -1,3 +1,5 @@
+#Questions for 4
+
 ### Reads quality control
 	
 *1. What is the structure of a FASTQ file? How is the quality of the data stored in
@@ -235,3 +237,129 @@ I sorted the differential expression results by the values of Log2 Fold, as this
 DESeq do it?
 
 A normalization step is very much needed, and DESEQ2 does it automatically. This is because datasets can have different sequencing depths as well as global differences in expression, which reffers to the case when a sample just as a higher expression level in all genes, which could cause bias. DESEQ2 normalizes against a size factor, assuming that most genes are not differentially expressed.
+
+
+# Questions for 5
+
+### Reads quality control
+
+*1. How is the quality of your data?*
+
+The quality of the raw data is quite high. We can see in the FastQC analysis (check Results) that the reads have an average Phred score of over 30. Areas towards the end of the reads are slightly lower quality, but that is in a way expected due to sequencing errors. The GC content (also talked about more in depth in Results section) is good and doesn't show any bias or signs of contamination.
+
+*2. How important is read preprocessing for downstream analyses and why?*
+
+This is a crucial step for downstream analysis, as bad raw data can compromise results. Steps such as checking quality and statistics with FastQC or trimming the adapters with Trimmomatic can offer good insight into the data, and lets us know what we need to focus on (additional steps to increase the quality can be added to the project plan at this step, if the raw data is problematic in any way).
+
+*3. What can generate the “fails” in FastQC that you observe in your data? Can
+these cause any problems during subsequent analyses?*
+
+Some fails that FastQC can notify us about low per base sequence quality (especially if present at the ends of sequences, it can indicate the presence of adapters), GC content which could mean there is a contamination, per base N content which means that a lot of bases are undetermined and therefore ambiguous data. If these problems are not identified and addressed early on, they can compromise the analysis and produce unreliable results - or could hinder the generation of the assembly altogether.
+
+
+### Reads preprocessing
+
+*4. How many reads have been discarded after trimming?*
+
+Dropped: 72145 (0.34%)
+
+0.34% of the reads were dropped, which is a very small fraction. This is expected, as the raw data was cleaned so there shouldn't have been much more to discard.
+
+*5. How can this affect your future analyses and results?*
+Trimming can have a big impact on the quality of the results. It removes the low quality bases or reads and cuts off adapter sequences. The overall data will be improved and there will be less bias. However, too much trimming can also damage the data.
+
+*6. How is the quality of your data after trimming?*
+
+The quality of the data did not change much after trimming, as only 0.34% of the reads were dropped. 
+
+*7. What quality threshold did you choose for the leading/trailing/slidingwindow
+parameters, and why?*
+
+```
+LEADING:3 TRAILING:3 SLIDINGWINDOW:4:20
+```
+Leading = 3 removes the bases from the start of reads if the quality score is below 3. This should improve the overall quality without being too aggresive.
+
+Trailing = 3 also removes the bases if the quality is below 3, but at the end of the reads
+
+Slidingwindow:4:20 = The sliding window size is 4 nucleotides, and the read is cut if the average quality within the window is below 20. I chose these values to find a balance between discarding poor reads, while retaining as many of the good quality reads as possible.
+
+### Genome and Metagenome Assembly
+
+*8. What are the k-mers? What are the problems and benefits of choosing a
+small or a large k-mer?*
+
+K-mers are subsequences of a sequence with the length of k nucleotides. Choosing a small k-mer means more sensitivity, as we will be able to identify more overlaps between reads, since shorter sequences are more likely to match. But of course, this can also cause false overlaps and much less specificity.
+
+Longer k-mers means better specificity, as matches are less likely to occur by chance. The require higher sequence coverage to find exact matches, but also need more computational power.
+
+*9. Some assemblers can include a read-correction step before doing the
+assembly. What is this step doing?*
+
+Read correction is a step in which sequencing errors in raw reads are detected and fixed before the assemly starts. This is an additional step to improve data quality if needed.
+
+### Annotation
+
+*10. How many features of each kind are detected in your contigs? Do you detect
+the same number of features as the authors? How do they differ?*
+
+Command line used:
+```
+grep -v "^#" eggnog_annotation.emapper.decorated.gff | cut -f3 | sort | uniq -c
+```
+Features:
+```
+  21483 CDS
+  21483 exon
+   3701 gene
+  15962 intron
+    278 mRNA
+   3947 start_codon
+   3941 stop_codon
+   3689 transcript
+```
+
+This data was only extracted from chromosome 3. The article mentioned 3,107 unique genes, and a total of annotated genes 26,898, for the whole genome, with no details about the features.
+
+
+*11. How many genes are annotated as ‘hypothetical protein’? Why is that so?
+How would you tackle that problem?*
+
+Command line used:
+```
+grep -i "Domain of unknown function" eggnog_annotation.emapper.decorated.gff | cut -f3 | sort | uniq -c
+
+```
+In the gff result, "Domain of unknown function" is used. This is because a protein is predicted to exist, but has no known function or additional information tied to it.
+
+In this project's case, 8 domains were found in this situation.
+
+
+### Mapping
+
+*15. What can cause mRNA reads not to map properly to genes in the
+chromosome? Do you expect this to differ between prokaryotic and eukaryotic
+projects?*
+
+There are many causes that can prevent mRNA reads from aligning, such as sequencing errors, low quality reads, contamination, post-translational modifications (RNA gets edited after it's been transcripted). In eukaryotes, the main reason reads don't align properly is splicing. This is de case because only eukaryotes have introns, whereas prokaryotes don't face this challenge. In prokaryotes mapping is usually simpler, so most errors come from contamination or technical issues.
+
+*16. Why can there be reads that don’t align to genes? How does that relate to the
+type of sequencing data you are mapping?*
+
+The type of sequencing data is very important: if reads come from unannotated regions or introns, they will not align to genes. Another reasons could be that the reads are low quality or contaminated, or the genome is incomplete and is missing the coding region for the read.
+
+### Expression analyses
+
+*17. What effect and implications does the p-value selection have on the
+expression results?*
+
+The p-value is very important, as it indicates if the differential expression for a gene is statistically significant. If p-value is high (many times the threshold is over 0.05), it means that the differential expression could have happened by chance. When describing differential expression it's important to choose genes that have a low p-value in order to be more confident in the results.
+
+*18. What is the q-value and how does it differ from the p-value? Which one
+should you use to determine if the result is statistically significant?*
+
+Q-value is adjusted p-value - it estimates the false discovery rate (FDR). P-value on the other hand measures the probability that we could observe the data if the null hypothesis is true. P-value of 0.05 means that we have a 5% chance of observing differential gene expression randomly, with no connection to the treatment. Q-value of 0.05 means that 5% of genes that we would call significant by p-value are actually false positives. 
+
+*19. What would you do to increase the statistical power of your expression analysis?*
+
+To increase the statistical power, I would filter out lowly expressed genes before any testing. This would hopefully reduce the noise. I would also try other normalisation methods than the DESeq2 one, to best reduce unwanted variation and make the data easier to compare.
