@@ -20,7 +20,13 @@ The 10 most significat genes by log2FoldChange, escore and padj are:
 
 
 ---
+
+![](https://github.com/biancasarc/genomeanalysis/blob/main/images/differential_expression/all_genes_differential_expr.png)
+
+![](https://github.com/biancasarc/genomeanalysis/blob/main/images/differential_expression/Top_10_differential_expression.png)
+
 ![](https://github.com/biancasarc/genomeanalysis/blob/main/images/differential_expression/Plot_top_10_genes.png)
+
 
 ---
 Next, we will go in depth into biological interpretation and hypotheses.
