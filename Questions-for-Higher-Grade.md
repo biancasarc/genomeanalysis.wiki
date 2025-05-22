@@ -210,6 +210,10 @@ indicate that a gene is expressed?
 
 ![](https://github.com/biancasarc/genomeanalysis/blob/main/images/differential_expression/distribution_of_read_counts.png)
 
+Zoomed in histogram:
+
+![](https://github.com/biancasarc/genomeanalysis/blob/main/images/differential_expression/zoomed_in_distribution.png)
+
 Most genes are not expressed - we notice in the histogram that the biggest majority has 0 read counts aligned to the genes. The amount of counts that indicates that a gene is expressed depends on the threshold we set. A very small number, like 1, could be wrong as it could just be due to noise. The usual lower threshold for gene expression is above 10.
 
 
@@ -220,6 +224,8 @@ it be?
 Some expression results are very similar to the article. Some of the most proeminent common genes are genes for heat shock proteins HSP70 and ABC transporter, however, some of the most significant genes are not found in the article. This could be due to many of the steps in the analysis, includng parameters used in alignment and mapping, to the sorting of differntial expression and functional annotation.
 
 32. How do the different samples and replicates cluster together?
+
+![](https://github.com/biancasarc/genomeanalysis/blob/main/images/differential_expression/pca.png)
 The heat treated samples cluster together very well, however the control samples don't really cluster. Probably with a few more samples, the clustering would be easier to visualise.
 
 33. How did you sort your differential expression results? Why?
