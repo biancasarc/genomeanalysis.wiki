@@ -183,3 +183,49 @@ BAM files contain the same information as SAM files, but in the binary version. 
 *26. What percentage of your reads map back to your contigs? Why do you think that is?*
 
 The overall alignment rate results for HISAT2 ([click here to view](https://github.com/biancasarc/genomeanalysis/blob/main/data/rna_mapping_results/hisat2.9923442.out)) show that approximately 9% of reads were mapped back to the contigs. This percentage might seem low at first, but it makes sense it the context: we mapped a few RNA-seq reads on a sequence that represents a whole chromosome. These sequences only correspont to a small part of the chromosome, which has many more other coding and non-coding genes.
+
+*27. What do you interpret from your read coverage differences across the genome?*
+
+The read coverage is:
+
+```
+control_1.sorted.bam Average coverage =  100.396
+control_2.sorted.bam Average coverage =  86.2084
+control_3.sorted.bam Average coverage =  93.5796
+heat_treated_1.sorted.bam Average coverage =  93.8417
+heat_treated_2.sorted.bam Average coverage =  89.7358
+heat_treated_3.sorted.bam Average coverage =  87.4984
+```
+The read coverage, which mean how many times the genome is covered by the reads, are quite similar for the 6 reads, ranging from 100 to 86. These values indicate high quality for RNA-seq, indicating that the downstream analyses will be reliable. The difference coverages between the reads are likely due to differences in alignment, RNA degradation or sequencing depth, not really indicating a biological meaning.
+
+*28. Do you see big differences between replicates?*
+
+The differences between replicates are certainly not significant. We also can't notice a difference between control samples and heat treated samples - the reads with the highest coverage and lowest coverage are both control.
+
+### Read counting
+
+30. What is the distribution of the counts per gene (plot a histogram of read
+counts per gene)? Are most genes expressed? How many counts would
+indicate that a gene is expressed?
+
+![](https://github.com/biancasarc/genomeanalysis/blob/main/images/differential_expression/distribution_of_read_counts.png)
+
+Most genes are not expressed - we notice in the histogram that the biggest majority has 0 read counts aligned to the genes. The amount of counts that indicates that a gene is expressed depends on the threshold we set. A very small number, like 1, could be wrong as it could just be due to noise. The usual lower threshold for gene expression is above 10.
+
+
+### Expression analyses
+
+31. If your expression results differ from those in the published article, why could
+it be?
+Some expression results are very similar to the article. Some of the most proeminent common genes are genes for heat shock proteins HSP70 and ABC transporter, however, some of the most significant genes are not found in the article. This could be due to many of the steps in the analysis, includng parameters used in alignment and mapping, to the sorting of differntial expression and functional annotation.
+
+32. How do the different samples and replicates cluster together?
+The heat treated samples cluster together very well, however the control samples don't really cluster. Probably with a few more samples, the clustering would be easier to visualise.
+
+33. How did you sort your differential expression results? Why?
+I sorted the differential expression results by the values of Log2 Fold, as this is the indicator of how much gene expression changes between the conditions. I also made sure to take into consideration the ajusted p-value (padj), which should be as low as possible and always under 0.5.
+
+34. Do you need a normalization step? What would you normalize against? Does
+DESeq do it?
+
+A normalization step is very much needed, and DESEQ2 does it automatically. This is because datasets can have different sequencing depths as well as global differences in expression, which reffers to the case when a sample just as a higher expression level in all genes, which could cause bias. DESEQ2 normalizes against a size factor, assuming that most genes are not differentially expressed.
