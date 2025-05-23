@@ -110,7 +110,7 @@ The cumulative plot is visibly steeper that before, which means we have much bet
 The GC content remained the same which is expected since we didn't make any changes to the nucleotides.
 
 #### NX plot
-![](https://github.com/biancasarc/genomeanalysis/blob/main/images/scaffoldin/nx%20plot.png)
+![](https://github.com/biancasarc/genomeanalysis/blob/main/images/scaffolding/nx%20plot.png)
 
 The NX plot shows true improvements. Both N50 and N75 are now close to 16 Mbp, which is almost the length of the whole genome. A single contig almost makes up the whole alignment - this means that at this step __we successfuly assembled chromosome 3 of *Niphotrichum japonicum*__.
 
