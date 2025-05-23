@@ -154,7 +154,11 @@ heat_treated_3.sorted.bam Average coverage =  87.4984
 Read coverages around show that the RNA mapping to the alignment went very well and are a marker that the downstream analyses will be reliable. The difference coverages between the reads are likely due to differences in alignment, RNA degradation or sequencing depth, not really indicating a biological meaning.
 
 ---
+
+
 Results for annotation and differential expression to be found in **"Differential Expression Results"** page.
+
+
 ---
 
 ## Chloroplast assembly
