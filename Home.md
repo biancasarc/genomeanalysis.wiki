@@ -1,4 +1,4 @@
-## AIM OF PROJECT
+## Project Plan
 The aim of the project is to perform a de novo chromosome assembly from a combination of Illumina short reads and Nanopore long reads combined with Hi-C scaffolding technology. Further, we will perform differential expression analysis using 3 control RNA-seq, and 3 heat treated RNA-seq. This will allow us to identify genes, both general and species-specific, that account for the heat tolerance phenotypes in N. japonicum. 
 
 ### The main steps and tools are:
