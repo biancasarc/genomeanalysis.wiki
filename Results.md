@@ -136,3 +136,32 @@ The Juicer contact map is a heatmap that shows how frequently different parts of
 In the lower right region we can see some black lines, which indicate where the other small condigs begin.
 
 An important observation is that **scaffolding was the most significat step in increasing the quality and contiguity of the alignment**, far surpassing polishing. 
+
+
+
+## Chloroplast assembly
+
+The chloroplast assembly was performed with GetOrganelle, and later checked with Quast. [👾check out my code😎](https://github.com/biancasarc/genomeanalysis/blob/main/code/get_organelle/get_organelle.sh)
+
+
+#### Cumulative plot
+![](https://github.com/biancasarc/genomeanalysis/blob/main/images/chloroplast_assembly/cummulative_plot.png)
+
+#### GC comtent
+![](https://github.com/biancasarc/genomeanalysis/blob/main/images/chloroplast_assembly/GC%20content.png)
+
+#### Nx plot
+![](https://github.com/biancasarc/genomeanalysis/blob/main/images/chloroplast_assembly/nx_plot.png)
+
+#### Quast report
+![](https://github.com/biancasarc/genomeanalysis/blob/main/images/chloroplast_assembly/quast_report.png)
+
+
+The total length of the chloroplast alignment is 1719 bases, which is very short - a plant's chloroplast genome is around ∼140 kb (Elsevier, 2025). An N50 of 582 indicates that there is a lot of fragmentation, and little contiguity. In such a small alignment, 12 contigs is quite a high number. However they are all similar in size, according to Nx plot. The GC content is low, but that is expected since many chloroplast genomes have a GC proportion of around 30% (Liu et al., 2025).
+
+
+### References
+
+Elsevier. (n.d.). Chloroplast genome. ScienceDirect. Retrieved May 23, 2025, from https://www.sciencedirect.com/topics/biochemistry-genetics-and-molecular-biology/chloroplast-genome
+
+Liu, PH., Yuan, Q., Liu, H. et al. Comprehensive analysis of complete chloroplast genome sequence of Morina L.. Sci Rep 15, 14858 (2025). https://doi.org/10.1038/s41598-025-99504-9
