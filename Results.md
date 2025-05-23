@@ -4,6 +4,8 @@ The analysis was started by preprocessing the reads:
 * __FastQC__ is a quality control tool that analyzes raw sequencing data to provide visual reports on metrics like base quality, GC content, and sequence duplication. [👾check out my code😎](https://github.com/biancasarc/genomeanalysis/blob/main/code/preprocessing/fastqc.txt)
 * __Trimmomatic__ is a preprocessing tool that trims and filters sequencing reads by removing adapters, low-quality bases, and other unwanted sequences to improve data quality before analysis. [👾check out my code😎](https://github.com/biancasarc/genomeanalysis/blob/main/code/preprocessing/trimmomatic.txt)
 
+### FastQC
+
 #### Illumina forward seq - R1
 #### FastQC per base sequence quality
 ![](https://github.com/biancasarc/genomeanalysis/blob/main/images/preprocessing/illumina%20r1%20per%20base%20q.png)
@@ -23,6 +25,14 @@ The results are almost identical to the forward seq. With these results, we are 
 
 #### GC content
 ![](https://github.com/biancasarc/genomeanalysis/blob/main/images/preprocessing/illumina%20r2%20per%20base%20gc.png)
+
+### Trimmomatic
+
+Result:
+```
+Input Read Pairs: 20979851 Both Surviving: 20250146 (96.52%) Forward Only Surviving: 399035 (1.90%) Reverse Only Surviving: 258525 (1.23%) Dropped: 72145 (0.34%)
+```
+Trimmomatic dropped 0.34% of the reads due to lower quality. This is a very small percentage, but is expected since the raw data was clean and had little ambiguity, as proved earlier by FastQC.
 
 
 ## Genome assembly
