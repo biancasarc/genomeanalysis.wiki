@@ -36,7 +36,10 @@ The aim of the project is to perform a de novo chromosome assembly from a combin
 15. Differential expression analysis
 > * featureCounts
 > * DESeq2
-16. Chloroplast assembly and annotation *(extra analysis)*
+16. Chloroplast assembly and analysis *(extra analysis)*
+> * GetOrganelle
+> * QUAST
+
 
 
 
@@ -60,7 +63,7 @@ The aim of the project is to perform a de novo chromosome assembly from a combin
 | Structural and functional annotation | BRAKER2     | Structural annotation pipeline. Uses genomic and RNA data to generate gene structure annotations                                            | 3h 20mins   | 27-Apr     |      ✅         |
 |                                  | eggNOGmapper   | Functional annotation. Compares with already known ontology entries.                                                                         | 2h          | 28-Apr     |   ✅            |
 | Differential expression analysis | featureCounts  | Tool to quantify gene expression levels. Uses the annotation file to assign reads to genomic features.                                      | 12h         | 09-May     |     ✅          |
-| Assembly of chloroplast genome   | GetOrganelle   | Tool specialised in organelle genome assembly.                                                                                               | 2h          | 14-May     | ✅              |
-| Annotation of chloroplast genome| eggNOGmapper   | Functional annotation. Compares with already known ontology entries.                                                                         | 2h          | 14-May     |              |
+| Assembly of chloroplast genome   | GetOrganelle   | Tool specialised in organelle genome assembly.                                                                                               | 20min          | 14-May     | ✅              |
+| Analysis of chloroplast genome| QUAST   | Functional annotation. Compares with already known ontology entries.                                                                         | 5min          | 14-May     |   ✅            |
 | PROJECT                          | PRESENTATION   | !!!                                                                                                                                          |             | 28-May     |              |
 
