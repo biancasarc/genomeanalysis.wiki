@@ -64,6 +64,6 @@ The aim of the project is to perform a de novo chromosome assembly from a combin
 |                                  | eggNOGmapper   | Functional annotation. Compares with already known ontology entries.                                                                         | 2h          | 28-Apr     |   ✅            |
 | Differential expression analysis | featureCounts  | Tool to quantify gene expression levels. Uses the annotation file to assign reads to genomic features.                                      | 12h         | 09-May     |     ✅          |
 | Assembly of chloroplast genome   | GetOrganelle   | Tool specialised in organelle genome assembly.                                                                                               | 20min          | 14-May     | ✅              |
-| Analysis of chloroplast genome| QUAST   | Functional annotation. Compares with already known ontology entries.                                                                         | 5min          | 14-May     |   ✅            |
+| Analysis of chloroplast genome| QUAST   |                                                                          | 5min          | 14-May     |   ✅            |
 | PROJECT                          | PRESENTATION   | !!!                                                                                                                                          |             | 28-May     |              |
 
