@@ -157,7 +157,7 @@ The chloroplast assembly was performed with GetOrganelle, and later checked with
 ![](https://github.com/biancasarc/genomeanalysis/blob/main/images/chloroplast_assembly/quast_report.png)
 
 
-The total length of the chloroplast alignment is 1719 bases, which is very short - a plant's chloroplast genome is around ∼140 kb (Elsevier, 2025). An N50 of 582 indicates that there is a lot of fragmentation, and little contiguity. In such a small alignment, 12 contigs is quite a high number. However they are all similar in size, according to Nx plot. The GC content is low, but that is expected since many chloroplast genomes have a GC proportion of around 30% (Liu et al., 2025).
+The total length of the chloroplast alignment is 1719 bases, which is very short - a plant's chloroplast genome is around ∼140 kb (Elsevier, 2025). An N50 of 582 indicates that there is a lot of fragmentation, and little contiguity. In such a small alignment, 12 contigs is quite a high number. However they are all similar in size, according to Nx plot. The GC content is low, but that is expected since many chloroplast genomes have a GC proportion of around 30% (Liu et al., 2025). Even if the log GC count is a good sign, it is certain that we only obtained a small portion of the chloroplast genome. This could be because chromosome 3 only has a portion of the chloroplast genes, and therefore we don't have all the sequences to build a whole alignment.
 
 
 ### References
