@@ -38,11 +38,13 @@ The resulting assembly was analysed with QUAST. Here are the results:
 The GC content is 42%, which is moderate. There is no significant skewness in the graph which would indicate contamination or bias.
 
 #### Cumulative plot
+
 ![](https://github.com/biancasarc/genomeanalysis/blob/main/images/dna%20assembly/cummulative%20plot.png)
 
 The cumulative plot line rises steeply in the beginning and then stabilizes, indicating that a few rage contigs cover most of the genome. This is exactly what we're expecting to hear, since we're sequencing one whole chromosome, and theoretically all sequences should be able to fit together.
 
 #### NX plot
+
 ![](https://github.com/biancasarc/genomeanalysis/blob/main/images/dna%20assembly/nx%20plot.png)
 
 From this plot we can extract the N50, which seems to be just over 2Mbp. High N50 values like these indicate high continuity, which is what we're aiming for. 
@@ -61,18 +63,26 @@ Genome polishing is performed with __Pilon__ with the purpose of improving the a
 Here are the results:
 
 #### GC content
+
+
 ![](https://github.com/biancasarc/genomeanalysis/blob/main/images/polishingh/gc%20content%23.png)
 
 #### Cumulative plot
+
+
 ![](https://github.com/biancasarc/genomeanalysis/blob/main/images/polishingh/cummulative.png)
 
 #### NX PLOT
+
+
 ![](https://github.com/biancasarc/genomeanalysis/blob/main/images/polishingh/nx%20plot.png)
 
 All the results above are very similar to the results we obtained before polishing. The cumulative plot plateaued slightly higher than before the polishing, which means there was a minimal imporvement. The GC content is still between 40 and 60%, having a nearly identical distribution to the one before polishing. The NX plot also doesn't show major changes.
 
 
 Here is the QUAST report:
+
+
 ![](https://github.com/biancasarc/genomeanalysis/blob/main/images/polishingh/text%20report.png)
 
 The statistics are very similar to the ones before Pilon. The largest contig has also not changed in size.
