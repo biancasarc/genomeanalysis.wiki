@@ -33,24 +33,24 @@ De novo assembly was performed using __Flye__ on clean Nanopore reads. Flye is a
 The resulting assembly was analysed with QUAST. Here are the results:
 
 #### GC content
-![](https://github.com/biancasarc/genomeanalysis/blob/main/images/dna%20assembly/gc%20content.png)
+![](https://github.com/biancasarc/genomeanalysis/blob/main/images/dna_assembly/gc%20content.png)
 
 The GC content is 42%, which is moderate. There is no significant skewness in the graph which would indicate contamination or bias.
 
 #### Cumulative plot
 
-![](https://github.com/biancasarc/genomeanalysis/blob/main/images/dna%20assembly/cummulative%20plot.png)
+![](https://github.com/biancasarc/genomeanalysis/blob/main/images/dna_assembly/cummulative%20plot.png)
 
 The cumulative plot line rises steeply in the beginning and then stabilizes, indicating that a few rage contigs cover most of the genome. This is exactly what we're expecting to hear, since we're sequencing one whole chromosome, and theoretically all sequences should be able to fit together.
 
 #### NX plot
 
-![](https://github.com/biancasarc/genomeanalysis/blob/main/images/dna%20assembly/nx%20plot.png)
+![](https://github.com/biancasarc/genomeanalysis/blob/main/images/dna_assembly/nx%20plot.png)
 
 From this plot we can extract the N50, which seems to be just over 2Mbp. High N50 values like these indicate high continuity, which is what we're aiming for. 
 
 Here is the QUAST report:
-![](https://github.com/biancasarc/genomeanalysis/blob/main/images/dna%20assembly/text%20results.png)
+![](https://github.com/biancasarc/genomeanalysis/blob/main/images/dna_assembly/text%20results.png)
 
 Some notable elements are that the total length of the alignment is almost 17 Mbp, and the longest contig is 4.6 Mbp, which is a good result. There are also no unidentified nucelotides (0 N's), which means we don't have ambiguity.
 
@@ -83,7 +83,7 @@ All the results above are very similar to the results we obtained before polishi
 Here is the QUAST report:
 
 
-![](https://github.com/biancasarc/genomeanalysis/blob/main/images/polishingh/text%20report.png)
+![](https://github.com/biancasarc/genomeanalysis/blob/main/images/polishing/text%20report.png)
 
 The statistics are very similar to the ones before Pilon. The largest contig has also not changed in size.
 
@@ -100,12 +100,12 @@ Visualisation is done with the help of __Juicer__, a pipeline for processing Hi-
 Here are the results obtained with the help of QUAST:
 
 #### Cumulative plot
-![](https://github.com/biancasarc/genomeanalysis/blob/main/images/scaffoldin/cummulative%20plot.png)
+![](https://github.com/biancasarc/genomeanalysis/blob/main/images/scaffolding/cummulative%20plot.png)
 
 The cumulative plot is visibly steeper that before, which means we have much better contiguity. The scaffolding step successfully merged the contigs, and created a more continuous assembly.
 
 #### GC content
-![](https://github.com/biancasarc/genomeanalysis/blob/main/images/scaffoldin/gc%20content.png)
+![](https://github.com/biancasarc/genomeanalysis/blob/main/images/scaffolding/gc%20content.png)
 
 The GC content remained the same which is expected since we didn't make any changes to the nucleotides.
 
@@ -115,12 +115,12 @@ The GC content remained the same which is expected since we didn't make any chan
 The NX plot shows true improvements. Both N50 and N75 are now close to 16 Mbp, which is almost the length of the whole genome. A single contig almost makes up the whole alignment - this means that at this step __we successfuly assembled chromosome 3 of *Niphotrichum japonicum*__.
 
 The QUAST report gives an even better insight into what's happening:
-![](https://github.com/biancasarc/genomeanalysis/blob/main/images/scaffoldin/text%20report.png)
+![](https://github.com/biancasarc/genomeanalysis/blob/main/images/scaffolding/text%20report.png)
 
 Indeed, the largest contig is almost 16 Mbp, while the whole genome is almost 17Mbp. The other contigs, which are very small, are probably due to the lower quality end of the sequence where there is some ambiguity, as signaled by __FastQC__ at the very beginning of the analysis.
 
 #### Juicer contact map
-![](https://github.com/biancasarc/genomeanalysis/blob/main/images/scaffoldin/juicer%20plot.png)
+![](https://github.com/biancasarc/genomeanalysis/blob/main/images/scaffolding/juicer%20plot.png)
 
 The Juicer contact map is a heatmap that shows how frequently different parts of the genome interact with each other. Here, axes X and Y are genomic coordinates, and each pixel represents an interaction frequency between two regions. The bright red indicates high interactions between the regions. In this case, we see a long, bright and almost always continuous red line. This indicates a contiguous and correctly ordered scaffold. There are a few intrerruptions to the red line, that suggest areas with lesser interaction. We can even hypothesize that that one of those points could be the centromere of the chromosome, since they are non-coding regions, so there would be no interaction.
 In the lower right region we can see some black lines, which indicate where the other small condigs begin.
