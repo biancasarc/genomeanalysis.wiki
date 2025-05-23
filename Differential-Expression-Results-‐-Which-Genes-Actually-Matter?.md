@@ -121,6 +121,16 @@ Although the FkbM family has not been directly associated with heat stress, othe
 
 ---
 
+Two genes are missing their descriptions: 2E6DZ and 2CNS9, identified here by their eggNOG_OGs. There genes had no functional information or known ortholog - therefore I am hypothesizing that they are species specific mechanisms involved in heat stress devense. More research and analysis needs to be done to understand the function and origins of these genes.
+
+---
+
+## Final thoughts and what I would do differently:
+
+In this part of the study, i focused on the 10 genes that had the most "extreme" upregulation and downregulation, measuring by the Log2Fold values. However, judging from the MA plot, most of the genes that are significant don't actually present such big differences in expression between the control and heat treated samples, as they are pooled close to the y=0 axis. Instead of looking for the biggest differences in expressions, I would try to find the biggest groups of gene families, or genes that are annotated with the same GO term so that they participate in the same biological process and their expression is linked. The magnitude of expression is not always the most significant factor - just because a gene is expressed at a lower level doesn’t mean it can't have an even more impactful phenotypic effect than a highly expressed genes. I would therefore focus on finding significant GO terms, and overall more trends in protein families, such as heat shock protein families (HSPs)
+
+---
+
 # References
 
 - El-Gebali, S., et al. (2024). Comprehensive analysis of ABC transporters in wheat under abiotic stress. *BMC Genomics*, 25, 63. https://bmcgenomics.biomedcentral.com/articles/10.1186/s12864-024-10063-1  
