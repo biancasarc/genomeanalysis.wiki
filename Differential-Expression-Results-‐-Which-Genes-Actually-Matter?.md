@@ -16,15 +16,20 @@ The 10 most significat genes by log2FoldChange, escore and padj are:
 | 28MUW      | Methyltransferase FkbM domain                                           | -              | 2.473093713      | 102.8850227    | up         | 5.370978166    | 5.370978166  | 1.63E-09   |
 
 
+
 [link to table here](https://github.com/biancasarc/genomeanalysis/blob/main/data/09_differential_expression/Final_10_annotated_and_statistics.csv)
 
-
 ---
+### DESeq2: MA plot
 
 ![](https://github.com/biancasarc/genomeanalysis/blob/main/images/differential_expression/all_genes_differential_expr.png)
 
+This plot shows differential expression results: x axis is the average expression level of each gene, and y axis is the log2fold change between the two conditions. Gray dots are genes without a significant differential expression, and blue dots are statistically significant. This graph shows the spread of significant genes. Most genes that are significant are clustered close to the y=0 axis, meaning that most significant genes don't have such "extreme" overexpression and underexpression levels.
+
+### 5 Most Overexpressed and 5 Most Underexpressed: a Heatmap 
 ![](https://github.com/biancasarc/genomeanalysis/blob/main/images/differential_expression/Top_10_differential_expression.png)
 
+In this heatmap, each row represents a gene. The hierarchical clustering on the left groups the genes if they have similar expression patterns
 ![](https://github.com/biancasarc/genomeanalysis/blob/main/images/differential_expression/Plot_top_10_genes.png)
 
 
