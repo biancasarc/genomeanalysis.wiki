@@ -65,17 +65,17 @@ Here are the results:
 #### GC content
 
 
-![](https://github.com/biancasarc/genomeanalysis/blob/main/images/polishingh/gc%20content%23.png)
+![](https://github.com/biancasarc/genomeanalysis/blob/main/images/polishing/gc%20content%23.png)
 
 #### Cumulative plot
 
 
-![](https://github.com/biancasarc/genomeanalysis/blob/main/images/polishingh/cummulative.png)
+![](https://github.com/biancasarc/genomeanalysis/blob/main/images/polishing/cummulative.png)
 
 #### NX PLOT
 
 
-![](https://github.com/biancasarc/genomeanalysis/blob/main/images/polishingh/nx%20plot.png)
+![](https://github.com/biancasarc/genomeanalysis/blob/main/images/polishing/nx%20plot.png)
 
 All the results above are very similar to the results we obtained before polishing. The cumulative plot plateaued slightly higher than before the polishing, which means there was a minimal imporvement. The GC content is still between 40 and 60%, having a nearly identical distribution to the one before polishing. The NX plot also doesn't show major changes.
 
