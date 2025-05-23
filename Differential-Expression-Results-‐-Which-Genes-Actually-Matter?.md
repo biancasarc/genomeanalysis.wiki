@@ -32,7 +32,7 @@ The 10 most significat genes by log2FoldChange, escore and padj are:
 ### 5 Most Overexpressed and 5 Most Underexpressed: a Heatmap 
 ![](https://github.com/biancasarc/genomeanalysis/blob/main/images/differential_expression/Top_10_differential_expression.png)
 
-In this heatmap, each row represents a gene. The hierarchical clustering on the left groups the genes if they have similar expression patterns. This shows a comparison between the expression levels in each sample.
+In this heatmap, each row represents a gene. The hierarchical clustering on the left groups the genes if they have similar expression patterns. This shows a comparison between the expression levels in each sample. In this representation, genes are in the same order as the table above (from top to bottom).
 
 ### Most upregulated and downregulated genes:
 ![](https://github.com/biancasarc/genomeanalysis/blob/main/images/differential_expression/Plot_top_10_genes.png)
