@@ -137,7 +137,25 @@ In the lower right region we can see some black lines, which indicate where the 
 
 An important observation is that **scaffolding was the most significat step in increasing the quality and contiguity of the alignment**, far surpassing polishing. 
 
+## Read coverage calculation
 
+The read coverage was calculated with BEDTools. [👾check out my code😎](https://github.com/biancasarc/genomeanalysis/blob/main/code/read_coverage/read_coverage_bedtools.txt)
+
+These statistics show how many times the genome is covered by the reads. These are the results:
+```
+control_1.sorted.bam Average coverage =  100.396
+control_2.sorted.bam Average coverage =  86.2084
+control_3.sorted.bam Average coverage =  93.5796
+heat_treated_1.sorted.bam Average coverage =  93.8417
+heat_treated_2.sorted.bam Average coverage =  89.7358
+heat_treated_3.sorted.bam Average coverage =  87.4984
+````
+
+Read coverages around show that the RNA mapping to the alignment went very well and are a marker that the downstream analyses will be reliable. The difference coverages between the reads are likely due to differences in alignment, RNA degradation or sequencing depth, not really indicating a biological meaning.
+
+---
+Results for annotation and differential expression to be found in **"Differential Expression Results"** page.
+---
 
 ## Chloroplast assembly
 
