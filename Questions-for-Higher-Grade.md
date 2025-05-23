@@ -124,9 +124,7 @@ We find out completenes by using marker genes. The percentage of marker genes fo
 
 *13. How does your assembly compare with the reference assembly? What could have caused the differences?*
 
-
-*14. Do you think your assembly is better/worse than the public one?*
-
+This is a de novo assembly attempt, after the de novo assemly in the paper. Therefore, it was not compared to a reference assembly.
 
 
 ### Annotation
